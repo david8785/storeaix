@@ -1,0 +1,2 @@
+# storeaix
+openstore
